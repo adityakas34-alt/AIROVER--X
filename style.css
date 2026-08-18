@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #07111f;
+    color: white;
+}
+
+.header {
+    text-align: center;
+    padding: 25px;
+}
+
+.header h1 {
+    font-size: 42px;
+}
+
+.header p {
+    color: #a8b6c8;
+    margin-top: 8px;
+}
+
+.dashboard {
+    width: 90%;
+    max-width: 1300px;
+    margin: auto;
+    display: grid;
+    gap: 20px;
+}
+
+.card {
+    background: #101d30;
+    border: 1px solid #263a56;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.card h2 {
+    margin-bottom: 20px;
+}
+
+
+/* CAMERA */
+
+.camera-box {
+    height: 350px;
+    background: #050b14;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #77879c;
+}
+
+
+/* SENSOR GRID */
+
+.sensor-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(180px, 1fr)
+    );
+    gap: 15px;
+}
+
+.sensor-box {
+    background: #18283d;
+    padding: 18px;
+    border-radius: 12px;
+}
+
+.sensor-box h3 {
+    color: #aebbd0;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+.sensor-box p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+/* CONTROLS */
+
+.controls {
+    text-align: center;
+}
+
+button {
+    background: #1769e0;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 6px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.stop {
+    background: #d62828;
+}
+
+
+/* AUTO SWITCH */
+
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 55px;
+    height: 30px;
+    margin-right: 10px;
+}
+
+.switch input {
+    display: none;
+}
+
+.slider {
+    position: absolute;
+    inset: 0;
+    background: #555;
+    border-radius: 30px;
+}
+
+.slider:before {
+    content: "";
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    left: 3px;
+    top: 3px;
+    background: white;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+    background: #1da65a;
+}
+
+.switch input:checked + .slider:before {
+    transform: translateX(25px);
+}
+
+
+/* CHAT */
+
+.chat-box {
+    background: #0b1626;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+#messages {
+    min-height: 150px;
+    max-height: 250px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+.bot {
+    background: #1c2d45;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.chat-input {
+    display: flex;
+    gap: 10px;
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #34465f;
+    background: #07111f;
+    color: white;
+}
